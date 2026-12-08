@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Egypt Tourism Guide — Private Concierge</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a1322'/%3E%3Cpath d='M16 6L5 25h22L16 6z' fill='none' stroke='%23c9a24b' stroke-width='2'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <!-- Luxury Deep Navy-to-Black Fallback Scene with Subtle Pyramid & Nile Line Art -->
+  <div class="hero-backdrop" id="heroBackdrop" aria-hidden="true">
+    <div class="hero-layer hero-layer-1">
+      <svg class="hero-line-art" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="goldHairline" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="rgba(201, 162, 75, 0.02)" />
+            <stop offset="50%" stop-color="rgba(201, 162, 75, 0.22)" />
+            <stop offset="100%" stop-color="rgba(201, 162, 75, 0.02)" />
+          </linearGradient>
+        </defs>
+        <!-- Subtle Giza horizon line-art silhouette -->
+        <path
+          d="M0,690 L310,690 L520,440 L710,690 L755,690 L930,490 L1085,690 L1120,690 L1215,580 L1300,690 L1440,690"
+          fill="none"
+          stroke="url(#goldHairline)"
+          stroke-width="1.35"
+        />
+        <line x1="520" y1="440" x2="595" y2="690" stroke="rgba(201, 162, 75, 0.11)" stroke-width="1" />
+        <line x1="930" y1="490" x2="985" y2="690" stroke="rgba(201, 162, 75, 0.1)" stroke-width="1" />
+        <circle cx="725" cy="360" r="155" fill="none" stroke="rgba(201, 162, 75, 0.08)" stroke-width="1" />
+      </svg>
+    </div>
+
+    <div class="hero-layer hero-layer-2">
+      <svg class="hero-line-art" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+        <!-- Subtle Nile felucca & Luxor colonnade line-art silhouette -->
+        <path
+          d="M0,715 Q360,695 720,715 T1440,715"
+          fill="none"
+          stroke="rgba(201, 162, 75, 0.16)"
+          stroke-width="1.2"
+        />
+        <path
+          d="M0,745 Q360,728 720,745 T1440,745"
+          fill="none"
+          stroke="rgba(201, 162, 75, 0.09)"
+          stroke-width="1"
+        />
+        <!-- Minimalist Felucca sail outline -->
+        <path
+          d="M840,702 L930,702 L908,714 L856,714 Z M886,702 L886,560 L948,686 Z"
+          fill="none"
+          stroke="rgba(201, 162, 75, 0.2)"
+          stroke-width="1.25"
+          stroke-linejoin="round"
+        />
+        <!-- Distant colonnade pillars -->
+        <path
+          d="M220,695 L220,625 M246,695 L246,625 M272,695 L272,625 M298,695 L298,625 M210,625 L308,625"
+          fill="none"
+          stroke="rgba(201, 162, 75, 0.13)"
+          stroke-width="1.15"
+        />
+      </svg>
+    </div>
+
+    <div class="hero-vignette"></div>
+    <div class="light-sweep"></div>
+    <div class="gold-particles" id="goldParticles"></div>
+  </div>
+
+  <!-- Main Centered Concierge Layout -->
+  <main class="app-shell">
+    <div class="concierge-grid" id="conciergeGrid">
+      <!-- Frosted Glass Chat Window -->
+      <section class="chat-window" id="chatWindow" aria-label="Egypt Tourism Guide Concierge Chat">
+        <header class="chat-header stagger-item">
+          <div class="header-brand">
+            <div class="monogram-crest" aria-hidden="true">
+              <span class="monogram-text">EG</span>
+            </div>
+            <div class="brand-meta">
+              <h1 class="brand-title">Egypt Tourism Guide</h1>
+              <div class="brand-status">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span class="status-label">Online</span>
+                <span class="status-sep" aria-hidden="true">·</span>
+                <span class="status-sub">Private Concierge</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="header-actions">
+            <button
+              type="button"
+              id="themeToggleBtn"
+              class="icon-btn magnetic-btn"
+              aria-label="Switch to light mode"
+              title="Toggle dark or light theme"
+            >
+              <!-- Sun / Moon 1.5px Lucide-style icons toggled via CSS -->
+              <svg class="line-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+              </svg>
+              <svg class="line-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+            </button>
+
+            <button
+              type="button"
+              id="clearChatBtn"
+              class="clear-btn magnetic-btn"
+              aria-label="Clear chat history"
+              title="Clear conversation"
+            >
+              <svg class="line-icon icon-trash" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 6h18M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" />
+              </svg>
+              <svg class="line-icon icon-check" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5" />
+              </svg>
+              <span class="clear-btn-label" id="clearChatLabel">Clear</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Scrollable Conversation Feed + Floating Scroll-to-Bottom -->
+        <div class="chat-feed-wrap stagger-item">
+          <div
+            class="chat-messages"
+            id="chatMessages"
+            role="log"
+            aria-live="polite"
+            aria-label="Conversation messages"
+          ></div>
+
+          <button
+            type="button"
+            id="scrollBottomBtn"
+            class="scroll-bottom-btn"
+            aria-label="Scroll to latest message"
+            title="Scroll to bottom"
+          >
+            <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 5v14M19 12l-7 7-7-7" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Contextual Quick Suggestion Chips -->
+        <div class="suggestions-bar stagger-item" id="suggestionsBar" aria-label="Suggested questions"></div>
+
+        <!-- Input Composer -->
+        <form class="composer-wrap stagger-item" id="chatForm" autocomplete="off">
+          <div class="input-frame" id="inputFrame">
+            <input
+              type="text"
+              id="messageInput"
+              class="chat-input"
+              placeholder="Ask about Giza, Luxor, Nile cruises, visas, cuisine..."
+              aria-label="Ask a question about traveling in Egypt"
+              maxlength="300"
+            />
+            <span class="char-counter" id="charCounter" aria-live="polite">0/300</span>
+          </div>
+
+          <button
+            type="submit"
+            id="sendButton"
+            class="send-btn magnetic-btn"
+            aria-label="Send message"
+            disabled
+          >
+            <span class="send-label">Send</span>
+            <svg class="line-icon send-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+            </svg>
+          </button>
+        </form>
+      </section>
+
+      <!-- Side Panel: Popular Destinations (Hidden on Mobile) -->
+      <aside class="destinations-panel stagger-item" aria-label="Popular destinations">
+        <div class="panel-head">
+          <p class="panel-eyebrow">Curated Highlights</p>
+          <h2 class="panel-title">Popular Destinations</h2>
+        </div>
+
+        <div class="destination-list" id="destinationList">
+          <button
+            type="button"
+            class="dest-card"
+            data-question="Tell me about the Pyramids of Giza"
+          >
+            <span class="dest-icon-wrap" aria-hidden="true">
+              <svg class="line-icon" viewBox="0 0 24 24">
+                <path d="M12 3L2 20h20L12 3z" />
+                <path d="M12 3l3.5 17" />
+              </svg>
+            </span>
+            <span class="dest-body">
+              <span class="dest-name">Giza</span>
+              <span class="dest-sub">Great Pyramids &amp; Sphinx</span>
+              <span class="dest-reveal">Ask concierge</span>
+            </span>
+            <svg class="line-icon dest-arrow" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="dest-card"
+            data-question="What is there to see in Luxor?"
+          >
+            <span class="dest-icon-wrap" aria-hidden="true">
+              <svg class="line-icon" viewBox="0 0 24 24">
+                <path d="M3 21h18M4 18h16M6 18V9M10 18V9M14 18V9M18 18V9M2 9l10-6 10 6" />
+              </svg>
+            </span>
+            <span class="dest-body">
+              <span class="dest-name">Luxor</span>
+              <span class="dest-sub">Karnak &amp; Valley of the Kings</span>
+              <span class="dest-reveal">Ask concierge</span>
+            </span>
+            <svg class="line-icon dest-arrow" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="dest-card"
+            data-question="What should I see in Aswan?"
+          >
+            <span class="dest-icon-wrap" aria-hidden="true">
+              <svg class="line-icon" viewBox="0 0 24 24">
+                <path d="M12 3v12M12 3l6 10H12M3 18h18l-2 3H5l-2-3z" />
+              </svg>
+            </span>
+            <span class="dest-body">
+              <span class="dest-name">Aswan</span>
+              <span class="dest-sub">Philae, Nubia &amp; Abu Simbel</span>
+              <span class="dest-reveal">Ask concierge</span>
+            </span>
+            <svg class="line-icon dest-arrow" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="dest-card"
+            data-question="What is there to do in Alexandria?"
+          >
+            <span class="dest-icon-wrap" aria-hidden="true">
+              <svg class="line-icon" viewBox="0 0 24 24">
+                <path d="M12 2v3M9 6h6l1 12H8L9 6zM6 21h12M8 10h8M17 4l2-1M7 4L5 3" />
+              </svg>
+            </span>
+            <span class="dest-body">
+              <span class="dest-name">Alexandria</span>
+              <span class="dest-sub">Bibliotheca &amp; Qaitbay Citadel</span>
+              <span class="dest-reveal">Ask concierge</span>
+            </span>
+            <svg class="line-icon dest-arrow" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="dest-card"
+            data-question="Where are the best beaches in Egypt?"
+          >
+            <span class="dest-icon-wrap" aria-hidden="true">
+              <svg class="line-icon" viewBox="0 0 24 24">
+                <path d="M2 15c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0M2 19c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0M12 10a4 4 0 1 0-4-4M12 2v1M4.9 4.9l.7.7M19.1 4.9l-.7.7" />
+              </svg>
+            </span>
+            <span class="dest-body">
+              <span class="dest-name">Red Sea</span>
+              <span class="dest-sub">Hurghada, Sharm &amp; Dahab</span>
+              <span class="dest-reveal">Ask concierge</span>
+            </span>
+            <svg class="line-icon dest-arrow" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="panel-footer">
+          <p class="panel-note">Select a destination to begin a curated briefing.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>

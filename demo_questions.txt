@@ -1,0 +1,19 @@
+# Egypt Tourism Guide — Live Presentation Demo Questions (10 total)
+# Try these live during the presentation to showcase normal understanding,
+# typo tolerance, and off-topic fallback handling.
+
+# --- 6 Normal Questions ---
+1. When do the Giza Pyramids open?
+2. What is there to see in Luxor?
+3. How much do tickets cost in Egypt?
+4. What Egyptian food should I try?
+5. Do I need a visa to visit Egypt?
+6. Is Egypt safe for tourists?
+
+# --- 2 Questions with Typos ---
+7. peramids ticket
+8. best tiem to visit egypt
+
+# --- 2 Off-Topic Questions (should trigger fallback) ---
+9. What is the weather on Mars?
+10. Who won the world cup?

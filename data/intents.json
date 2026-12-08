@@ -1,0 +1,467 @@
+{
+  "intents": [
+    {
+      "tag": "greetings",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey there",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Marhaba",
+        "Salam",
+        "Hi, can you help me?",
+        "Hello, I am planning a trip to Egypt",
+        "hey",
+        "hello there",
+        "hi guide"
+      ],
+      "responses": [
+        "Ahlan wa sahlan! Welcome to the Egypt Tourism Guide. How can I help you plan your trip to Egypt today?",
+        "Hello! I'm your Egypt Tourism Guide. Ask me about the Pyramids, Luxor, Aswan, museums, ticket prices, transport, food, or travel tips!",
+        "Marhaba! Ready to explore Egypt? Ask me anything about top sights, opening hours, getting around, or local customs."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later",
+        "Have a nice day",
+        "Talk to you later",
+        "That is all for now",
+        "I am done, thanks",
+        "Catch you later",
+        "Ma'a salama",
+        "bye bye",
+        "exit chat"
+      ],
+      "responses": [
+        "Ma'a salama! Have a wonderful and unforgettable journey in Egypt!",
+        "Goodbye! Safe travels, and feel free to return anytime if you have more questions about Egypt.",
+        "See you later! Wishing you an amazing time exploring the Land of the Pharaohs."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thank you",
+        "Thanks",
+        "Thanks a lot",
+        "Thank you so much",
+        "That was very helpful",
+        "Appreciate the help",
+        "Shukran",
+        "Awesome, thanks!",
+        "Great information, thank you",
+        "thx",
+        "many thanks"
+      ],
+      "responses": [
+        "Afwan (you're welcome)! Let me know if you need any more help planning your Egypt trip.",
+        "Happy to help! Feel free to ask about anything else—from temples and cruises to food and safety.",
+        "You're very welcome! Enjoy preparing for your adventure in Egypt."
+      ]
+    },
+    {
+      "tag": "bot_identity",
+      "patterns": [
+        "Who are you?",
+        "What are you?",
+        "What can you do?",
+        "How can you help me?",
+        "What topics do you know?",
+        "Are you a travel guide?",
+        "What can this chatbot do?",
+        "What kind of questions can I ask?",
+        "bot info",
+        "help topics"
+      ],
+      "responses": [
+        "I am the Egypt Tourism Guide chatbot! I can help you with major sights (Giza Pyramids, Cairo museums, Luxor, Aswan, Alexandria, Red Sea), ticket prices, opening hours, transport, best time to visit, Egyptian food, visas, and safety tips.",
+        "I'm your virtual guide to traveling in Egypt. Try asking things like 'When do the Pyramids open?', 'What should I eat in Cairo?', or 'Is Egypt safe for tourists?'"
+      ]
+    },
+    {
+      "tag": "pyramids_giza",
+      "patterns": [
+        "Tell me about the Pyramids of Giza",
+        "How do I visit the Great Pyramid?",
+        "What is there to see at the Giza Plateau?",
+        "Can I go inside the Great Pyramid of Khufu?",
+        "Tell me about the Sphinx",
+        "Where are the Pyramids located?",
+        "Is camel riding near the pyramids worth it?",
+        "How far are the pyramids from Cairo?",
+        "Which pyramids should I visit around Cairo?",
+        "giza pyramids",
+        "great sphinx",
+        "pyramids cairo"
+      ],
+      "responses": [
+        "The Giza Plateau—just ~15–20 km southwest of central Cairo—is home to the Great Pyramid of Khufu, the Pyramid of Khafre, the Pyramid of Menkaure, and the Great Sphinx. You can walk the plateau, enter the Great Pyramid (requires a separate interior ticket), and visit the Panorama viewpoint for classic photos. Tip: arrive right at opening time for cooler weather and fewer crowds.",
+        "At Giza, don't miss the three main pyramids and the Sphinx. Nearby day trips also include Saqqara (the Step Pyramid of Djoser, the oldest stone pyramid) and Dahshur (the Bent and Red Pyramids). If you ride a camel or horse, agree clearly on the total price in EGP before mounting, or book through a licensed guide."
+      ]
+    },
+    {
+      "tag": "cairo_museums",
+      "patterns": [
+        "Which museums should I visit in Cairo?",
+        "Tell me about the Grand Egyptian Museum",
+        "Is the Egyptian Museum in Tahrir still open?",
+        "Where can I see King Tutankhamun's treasures?",
+        "Where are the royal mummies displayed?",
+        "Tell me about NMEC museum",
+        "What is the best museum in Cairo?",
+        "What museums are near the pyramids?",
+        "Tell me about Coptic Museum or Islamic Art Museum",
+        "cairo museums",
+        "grand egyptian museum",
+        "royal mummies museum"
+      ],
+      "responses": [
+        "Cairo has three world-class Egyptology museums: 1) The Grand Egyptian Museum (GEM) near the Giza Pyramids—featuring the Grand Staircase, colossal Ramesses II statue, and Tutankhamun's collection; 2) The historic Egyptian Museum in Tahrir Square; and 3) The National Museum of Egyptian Civilization (NMEC) in Fustat, which houses the famous Royal Mummies Hall.",
+        "Beyond ancient Egyptology, Cairo also boasts the Museum of Islamic Art (Bab al-Khalq) and the Coptic Museum (in Old Cairo). For mummies, head to NMEC; for monumental scale and modern galleries near Giza, visit the Grand Egyptian Museum."
+      ]
+    },
+    {
+      "tag": "cairo_attractions",
+      "patterns": [
+        "What are the top things to do in Cairo?",
+        "Tell me about Khan el Khalili bazaar",
+        "Should I visit the Citadel of Saladin?",
+        "What can I see in Islamic Cairo and Old Cairo?",
+        "Is Al Moez Street worth visiting?",
+        "What is there to see in Coptic Cairo?",
+        "Tell me about Cairo Tower",
+        "What should I do in Cairo besides the pyramids?",
+        "cairo sights",
+        "khan el khalili",
+        "old cairo attractions"
+      ],
+      "responses": [
+        "Besides the Pyramids and museums, top Cairo highlights include the Citadel of Saladin (with the Mosque of Muhammad Ali and city views), Historic Islamic Cairo along Al-Muizz Street, and shopping or having mint tea at Khan el-Khalili bazaar (El Fishawy cafe).",
+        "Don't miss Coptic Cairo (Hanging Church, Abu Serga Church, and Ben Ezra Synagogue) and an evening felucca sailboat ride on the Nile. Sunset from Cairo Tower on Zamalek island or Al-Azhar Park also offers great skyline views."
+      ]
+    },
+    {
+      "tag": "luxor_attractions",
+      "patterns": [
+        "What is there to see in Luxor?",
+        "Tell me about Karnak Temple and Luxor Temple",
+        "How do I visit the Valley of the Kings?",
+        "Is a hot air balloon ride in Luxor safe and worth it?",
+        "What is on the West Bank vs East Bank of Luxor?",
+        "Tell me about Hatshepsut Temple",
+        "How many days do I need in Luxor?",
+        "What are the Colossi of Memnon?",
+        "Best temples to visit in Luxor",
+        "luxor temples",
+        "valley of the kings",
+        "luxor balloon"
+      ],
+      "responses": [
+        "Luxor is often called the world's greatest open-air museum, split across two Nile banks. On the East Bank: massive Karnak Temple and illuminated Luxor Temple. On the West Bank: the Valley of the Kings (tomb of Tutankhamun, Seti I, etc.), Queen Hatshepsut's Mortuary Temple, Medinet Habu, and the Colossi of Memnon.",
+        "Plan at least 2 to 3 days in Luxor. Sunrise hot air balloon rides over the West Bank are iconic—book with a reputable licensed operator. Note that Valley of the Kings standard tickets cover 3 tombs, while premium tombs like Tutankhamun or Seti I require separate add-on tickets."
+      ]
+    },
+    {
+      "tag": "aswan_attractions",
+      "patterns": [
+        "What should I see in Aswan?",
+        "Tell me about Philae Temple",
+        "How do I visit Abu Simbel from Aswan?",
+        "Is a Nubian village in Aswan worth visiting?",
+        "Tell me about the Aswan High Dam",
+        "What is the Unfinished Obelisk?",
+        "How many days should I spend in Aswan?",
+        "What are the best things to do in Aswan?",
+        "Can I sail a felucca in Aswan?",
+        "aswan attractions",
+        "abu simbel",
+        "philae temple",
+        "visit aswan trip"
+      ],
+      "responses": [
+        "Aswan is relaxed and scenic, famous for granite Nile islands and Nubian culture. Top sights include Philae Temple (reached by short motorboat), the Unfinished Obelisk, the Aswan High Dam, Elephantine Island, and colorful Nubian villages like Gharb Soheil.",
+        "Aswan is also the gateway to Abu Simbel—about 3 to 3.5 hours south by road (or a short flight)—whose colossal rock-cut temples of Ramesses II are a must-see. Spending 2 to 3 days in Aswan lets you enjoy sunset felucca sailing around Kitchener's Island and the First Cataract."
+      ]
+    },
+    {
+      "tag": "alexandria_attractions",
+      "patterns": [
+        "What is there to do in Alexandria?",
+        "Tell me about Bibliotheca Alexandrina",
+        "Can I do a day trip from Cairo to Alexandria?",
+        "What is Qaitbay Citadel?",
+        "Tell me about the Catacombs of Kom El Shoqafa",
+        "Is Alexandria worth visiting?",
+        "Tell me about Pompey's Pillar and Montaza Gardens",
+        "Best places to visit in Alexandria Egypt",
+        "alexandria sights",
+        "alexandria day trip",
+        "qaitbay citadel"
+      ],
+      "responses": [
+        "Alexandria sits on the Mediterranean coast, about 2.5–3 hours from Cairo by train or car, making it an easy day trip or overnight stay. Top sights include the modern Bibliotheca Alexandrina, Qaitbay Citadel (built on the site of the ancient Pharos Lighthouse), and the Catacombs of Kom El Shoqafa.",
+        "While in Alexandria, also check out Pompey's Pillar, the Roman Amphitheatre, Montaza Palace Gardens, and fresh seafood restaurants along the Corniche."
+      ]
+    },
+    {
+      "tag": "red_sea_resorts",
+      "patterns": [
+        "Where are the best beaches in Egypt?",
+        "Tell me about Sharm El Sheikh and Hurghada",
+        "Is Dahab good for diving and snorkeling?",
+        "Where can I go scuba diving in the Red Sea?",
+        "What is Marsa Alam known for?",
+        "Which Red Sea resort should I choose?",
+        "Can I swim with dolphins or turtles in Egypt?",
+        "Best coastal towns in Egypt for relaxation",
+        "red sea beaches",
+        "hurghada sharm dahab",
+        "egypt diving"
+      ],
+      "responses": [
+        "Egypt's Red Sea coast has world-famous coral reefs and year-round sunshine. Hurghada and El Gouna are great for resorts, island boat trips, and family-friendly beaches; Sharm El Sheikh offers Ras Mohammed National Park and lively reefs; Dahab is laid-back and beloved by divers, freedivers, and backpackers (famous for the Blue Hole).",
+        "If you're seeking quieter reefs, dugongs, and sea turtles, consider Marsa Alam further south. For a classic itinerary, many travelers pair Cairo, Luxor, and Aswan with 3–4 days relaxing on the Red Sea."
+      ]
+    },
+    {
+      "tag": "nile_cruise",
+      "patterns": [
+        "Should I take a Nile cruise?",
+        "How long is a Nile cruise between Luxor and Aswan?",
+        "What is the difference between a Nile cruise ship and a dahabiya?",
+        "Does a Nile cruise stop at Edfu and Kom Ombo?",
+        "When is the best direction for a Nile cruise?",
+        "How much does a Nile cruise cost?",
+        "Tell me about sailing on the Nile",
+        "Is a felucca overnight trip good?",
+        "nile cruise",
+        "dahabiya sailing",
+        "luxor aswan boat"
+      ],
+      "responses": [
+        "A Nile cruise between Luxor and Aswan is a classic way to see Upper Egypt. Standard itineraries run 3 nights (Aswan to Luxor) or 4 nights (Luxor to Aswan) and usually include guided stops at Edfu Temple and Kom Ombo Temple. Prices vary widely by season and ship class, so check official operators for current rates.",
+        "Large cruise ships offer pools and full-board buffets, while traditional wooden dahabiyas carry fewer passengers (10–20) for a quieter, boutique sailing experience. Budget travelers also enjoy short daytime or overnight felucca trips around Aswan."
+      ]
+    },
+    {
+      "tag": "ticket_prices",
+      "patterns": [
+        "How much do tickets cost in Egypt?",
+        "What are the entrance fees for the Pyramids?",
+        "Can I pay for temple tickets with cash or credit card?",
+        "Is there a student discount for tourists in Egypt?",
+        "What is the Cairo Pass and Luxor Pass?",
+        "How much does it cost to enter Valley of the Kings?",
+        "Where do I buy attraction tickets in Egypt?",
+        "Are tickets cheaper with an ISIC card?",
+        "pyramids ticket price",
+        "entrance fees",
+        "enter pyramids cost"
+      ],
+      "responses": [
+        "Most major Egyptian archaeological sites and museums now operate cashless ticketing—you pay by bank card (Visa/Mastercard) at the booth or online. Note: ticket prices may change, so always check the official Egymonuments portal (egymonuments.com / egymonuments.gov.eg) before your visit.",
+        "Foreign visitors generally pay around 300–1,000+ EGP depending on the site (with extra add-on tickets for entering the Great Pyramid interior, Tutankhamun's tomb, or Abu Simbel), and students up to age 30 with a valid ISIC card typically receive a 50% discount. Because fees may change, please verify exact rates on the official Ministry of Tourism and Antiquities website."
+      ]
+    },
+    {
+      "tag": "opening_hours",
+      "patterns": [
+        "What are the opening hours of the Pyramids?",
+        "When do temples in Luxor and Aswan open?",
+        "What time does the Egyptian Museum close?",
+        "When is the best time of day to visit the Pyramids?",
+        "Are tourist sites open on Fridays and holidays?",
+        "Does Karnak Temple stay open at night?",
+        "What are the opening hours for Valley of the Kings?",
+        "When do museums open in Cairo?",
+        "When do the Giza Pyramids open?",
+        "pyramids opening hours",
+        "luxor hours",
+        "museum hours",
+        "museum opening hours",
+        "museum closing time"
+      ],
+      "responses": [
+        "Most outdoor archaeological sites—including the Giza Pyramids, Valley of the Kings, and Aswan temples—open early around 6:00 AM–7:00 AM and close around 4:00 PM–5:00 PM (extended slightly in summer). Museums generally open around 9:00 AM to 5:00 PM.",
+        "Major tourist sites remain open on Fridays and public holidays, though hours can shorten slightly during Ramadan. Notably, Luxor Temple stays open late into the evening (around 8:00–9:00 PM) and looks stunning lit up at night! Arriving right at opening time beats both crowds and midday heat."
+      ]
+    },
+    {
+      "tag": "best_time_to_visit",
+      "patterns": [
+        "When is the best time to visit Egypt?",
+        "What is the weather like in Egypt?",
+        "Is summer too hot to visit Luxor and Aswan?",
+        "What should I pack for winter in Egypt?",
+        "What are the best months for a Nile cruise?",
+        "Is October or November good for visiting Egypt?",
+        "What is the climate like in Cairo in winter?",
+        "When is peak tourist season in Egypt?",
+        "best time egypt",
+        "best time luxor",
+        "egypt weather"
+      ],
+      "responses": [
+        "The best time to visit Egypt is from October to April, when daytime temperatures in Cairo, Luxor, and Aswan are pleasant (roughly 20°C–28°C). Peak tourist season runs from December through February.",
+        "From May to September, southern Egypt (Luxor, Aswan, Abu Simbel) gets very hot—often exceeding 40°C—though Red Sea resorts stay breezy and great for water sports. In winter, pack light layers for sunny days and a warm jacket for chilly desert evenings and early mornings."
+      ]
+    },
+    {
+      "tag": "transport",
+      "patterns": [
+        "How do I get around Cairo and Egypt?",
+        "Is Uber available in Cairo and Luxor?",
+        "Should I take the train or fly from Cairo to Luxor?",
+        "Tell me about the Cairo Metro",
+        "How do I travel between Cairo, Luxor, and Aswan?",
+        "How do I get from Cairo to Luxor or Alexandria?",
+        "Are domestic flights in Egypt reliable?",
+        "Can I take a bus like Go Bus in Egypt?",
+        "How do I get from Cairo Airport to downtown?",
+        "egypt transport",
+        "cairo metro uber",
+        "train cairo luxor"
+      ],
+      "responses": [
+        "Inside Cairo and Alexandria, Uber, Careem, and inDrive are widely used, affordable, and avoid taxi haggling. The Cairo Metro is fast and cheap for dodging traffic, with women-only cars available on each train.",
+        "For long distances (Cairo to Luxor or Aswan), domestic flights (~1 hour via EgyptAir or Air Cairo) save the most time. Alternatively, overnight sleeper trains (Watania) or daytime Talgo/AC trains and comfortable intercity buses (like Go Bus or Blue Bus) connect major cities and Red Sea resorts."
+      ]
+    },
+    {
+      "tag": "egyptian_food",
+      "patterns": [
+        "What Egyptian food should I try?",
+        "Tell me about koshari",
+        "Is street food safe to eat in Egypt?",
+        "What do Egyptians eat for breakfast?",
+        "What are traditional Egyptian desserts and drinks?",
+        "Can I drink tap water in Egypt?",
+        "Are there vegetarian options in Egyptian cuisine?",
+        "Best dishes to eat in Cairo",
+        "egyptian food",
+        "koshari taameya",
+        "tap water egypt"
+      ],
+      "responses": [
+        "Egyptian cuisine is flavorful and very vegetarian-friendly! Must-try dishes include Koshari (Egypt's national dish of lentils, rice, pasta, crispy onions, and spiced tomato sauce), Ful Medames (slow-cooked fava beans), Taameya (fava-bean falafel), Molokhia, Hawawshi, and grilled kebabs/kofta.",
+        "For dessert, try Om Ali, Konafa, or Basbousa, and drink fresh sugarcane juice (asab), hibiscus tea (karkadeh), or mint tea. Always stick to sealed bottled water (check the cap seal) and choose busy, well-reviewed restaurants for street food."
+      ]
+    },
+    {
+      "tag": "safety_tips",
+      "patterns": [
+        "Is Egypt safe for tourists?",
+        "What safety tips should I know for Egypt?",
+        "Is Egypt safe for solo female travelers?",
+        "How do I avoid tourist scams in Egypt?",
+        "What is the dress code in Egypt?",
+        "How does tipping or baksheesh work?",
+        "Should I bargain at markets in Egypt?",
+        "Common scams around the Pyramids",
+        "safety tips",
+        "is it safe",
+        "egypt scams dress code",
+        "what to wear in egypt"
+      ],
+      "responses": [
+        "Egypt is generally safe for tourists, with dedicated tourist police at major archaeological sites and hotels. The biggest annoyance for visitors is persistent touts around high-traffic spots like the Giza Pyramids and Khan el-Khalili—a polite but firm 'La, shukran' (No, thank you) and keeping moving works best.",
+        "Key tips: dress modestly away from beach resorts (covering shoulders and knees, especially at mosques and churches), use Uber/Careem or agree on taxi/carriage fares upfront, bargain cheerfully at bazaars, and carry small EGP notes for tipping (baksheesh) bathroom attendants, porters, and drivers."
+      ]
+    },
+    {
+      "tag": "visa_entry",
+      "patterns": [
+        "Do I need a visa to visit Egypt?",
+        "Can I get a visa on arrival at Cairo Airport?",
+        "How do I apply for an Egypt e-Visa?",
+        "How long must my passport be valid for Egypt?",
+        "How much does an Egypt tourist visa cost?",
+        "What are the entry requirements for Egypt?",
+        "Is Sinai-only visa free in Sharm El Sheikh?",
+        "Where do I buy the visa sticker at the airport?",
+        "egypt visa",
+        "visa on arrival",
+        "evisa egypt"
+      ],
+      "responses": [
+        "Many nationalities (including US, UK, EU, Canada, Australia) can either apply online in advance for an Egypt e-Visa via the official portal (visa2egypt.gov.eg) or buy a 30-day Visa on Arrival sticker (around $25 USD in cash) at bank kiosks inside Egyptian airports before passport control. Visa fees and rules may change, so please verify with the official e-Visa portal or your Egyptian embassy before travel.",
+        "Your passport must be valid for at least 6 months beyond your arrival date. Travelers flying directly into Sharm El Sheikh, Dahab, or Taba for up to 15 days without leaving South Sinai can often receive a free Sinai-only stamp—always confirm current entry rules and fees on official government sources before flying."
+      ]
+    },
+    {
+      "tag": "currency_payments",
+      "patterns": [
+        "What currency is used in Egypt?",
+        "Should I bring cash or use credit cards in Egypt?",
+        "Are ATMs easy to find in Cairo and Luxor?",
+        "Can I pay in US dollars or Euros in Egypt?",
+        "Where should I exchange money in Egypt?",
+        "Do shops and markets accept credit cards?",
+        "How much cash should I carry in Egypt?",
+        "What is the Egyptian Pound?",
+        "egypt currency",
+        "egyptian pound atm",
+        "cash credit card egypt",
+        "pay by card"
+      ],
+      "responses": [
+        "Egypt's official currency is the Egyptian Pound (EGP). While hotels, mid-to-upscale restaurants, and archaeological ticket booths accept Visa and Mastercard, cash in EGP is essential for bazaars, street food, tips, feluccas, and small shops.",
+        "ATMs from major banks (like CIB, NBE, Banque Misr, HSBC) are widely available in cities and airports and give official exchange rates. Avoid street money changers—use bank ATMs or official exchange counters, and keep small denominations (10, 20, 50 EGP notes) handy."
+      ]
+    },
+    {
+      "tag": "language_culture",
+      "patterns": [
+        "What language is spoken in Egypt?",
+        "Do people in Egypt speak English?",
+        "What useful Arabic phrases should I learn?",
+        "What are the weekend days in Egypt?",
+        "Are there photography rules at Egyptian tombs and museums?",
+        "What is Ramadan like for tourists in Egypt?",
+        "Cultural etiquette tips for visiting Egypt",
+        "How do you say hello and thank you in Arabic?",
+        "egypt language",
+        "arabic phrases",
+        "egypt photography rules"
+      ],
+      "responses": [
+        "The official language is Arabic (Egyptian Arabic dialect is spoken daily), and English is widely understood in hotels, tourist areas, and by guides. Learning a few words goes a long way: 'Ahlan' (hello), 'Shukran' (thank you), 'Afwan' (you're welcome), and 'La, shukran' (no, thank you).",
+        "Good to know: the Egyptian weekend is Friday and Saturday (Friday midday prayers can make streets quieter before noon). Most sites allow phone photography for free, though flash is banned inside tombs/museums, and some tombs (like Valley of the Kings) restrict professional cameras or tripods without a permit."
+      ]
+    },
+    {
+      "tag": "itinerary_duration",
+      "patterns": [
+        "How many days should I spend in Egypt?",
+        "Can you suggest a 7 day Egypt itinerary?",
+        "What is a good 10 day itinerary in Egypt?",
+        "How should I split my time between Cairo, Luxor, and Aswan?",
+        "What is the classic first-time Egypt route?",
+        "Can I see Egypt in one week?",
+        "Where should I go after Cairo?",
+        "Help me plan a trip route across Egypt",
+        "egypt itinerary",
+        "7 day egypt plan",
+        "how many days egypt"
+      ],
+      "responses": [
+        "For a first visit, 7 to 10 days is ideal. A classic 7-day route: Days 1–3 in Cairo (Giza Pyramids, Saqqara, GEM/Egyptian Museum, Islamic Cairo), fly to Aswan or Luxor for Days 4–6 (Philae, Abu Simbel day trip, Valley of the Kings, Karnak), and return to Cairo on Day 7.",
+        "With 10 to 12 days, you can comfortably add a 3–4 night Nile cruise between Aswan and Luxor plus 3 relaxing days on the Red Sea (Hurghada, Sharm El Sheikh, or Dahab) or a day trip to Alexandria."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "I'm not sure I understood that! I specialize in Egypt tourism—try asking me about the Pyramids, Cairo museums, Luxor, Aswan, ticket prices, opening hours, transport, food, or safety tips.",
+        "Sorry, I didn't quite catch how that relates to visiting Egypt. Could you rephrase your question? For example, ask about top attractions, best time to visit, visas, or getting around."
+      ]
+    }
+  ]
+}
