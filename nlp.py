@@ -13,6 +13,8 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
 REQUIRED_NLTK_RESOURCES = [
     ("tokenizers/punkt", "punkt"),
     ("tokenizers/punkt_tab", "punkt_tab"),
@@ -41,19 +43,38 @@ EXTRA_FILLER_WORDS = {
 
 
 def ensure_nltk_data() -> None:
-    """Download required NLTK datasets into ./nltk_data (or temp fallback) if missing."""
-    local_dir = Path(
-        os.environ.get("NLTK_DATA") or (Path(__file__).resolve().parent / "nltk_data")
-    )
-    fallback_dir = Path(tempfile.gettempdir()) / "nltk_data"
+    """Ensure required NLTK datasets exist via NLTK_DATA or bundled ./nltk_data."""
+    bundled_dir = Path(BASE_DIR) / "nltk_data"
+    env_nltk_data = os.environ.get("NLTK_DATA", "").strip()
+    candidates: list[Path] = []
+    if env_nltk_data:
+        for entry in env_nltk_data.split(os.pathsep):
+            if entry.strip():
+                candidates.append(Path(entry.strip()))
+    candidates.append(bundled_dir)
 
-    for candidate in (local_dir, fallback_dir):
+    for candidate in reversed(candidates):
         candidate_str = str(candidate)
-        if candidate_str not in nltk.data.path:
-            nltk.data.path.append(candidate_str)
+        if candidate_str in nltk.data.path:
+            nltk.data.path.remove(candidate_str)
+        nltk.data.path.insert(0, candidate_str)
+
+    missing: list[tuple[str, str]] = []
+    for resource_path, package_name in REQUIRED_NLTK_RESOURCES:
+        try:
+            nltk.data.find(resource_path)
+        except LookupError:
+            missing.append((resource_path, package_name))
+
+    if not missing:
+        return
+
+    fallback_dir = Path(tempfile.gettempdir()) / "nltk_data"
+    if str(fallback_dir) not in nltk.data.path:
+        nltk.data.path.append(str(fallback_dir))
 
     download_dir: Path | None = None
-    for candidate in (local_dir, fallback_dir):
+    for candidate in (*candidates, fallback_dir):
         try:
             candidate.mkdir(parents=True, exist_ok=True)
             if os.access(candidate, os.W_OK):
@@ -62,14 +83,11 @@ def ensure_nltk_data() -> None:
         except OSError:
             continue
 
-    for resource_path, package_name in REQUIRED_NLTK_RESOURCES:
-        try:
-            nltk.data.find(resource_path)
-        except LookupError:
-            if download_dir is not None:
-                nltk.download(package_name, download_dir=str(download_dir), quiet=True)
-            else:
-                nltk.download(package_name, quiet=True)
+    for _, package_name in missing:
+        if download_dir is not None:
+            nltk.download(package_name, download_dir=str(download_dir), quiet=True)
+        else:
+            nltk.download(package_name, quiet=True)
 
 
 class TourismChatbotNLP:
@@ -84,7 +102,7 @@ class TourismChatbotNLP:
         ensure_nltk_data()
 
         if intents_path is None:
-            intents_path = Path(__file__).resolve().parent / "data" / "intents.json"
+            intents_path = os.path.join(BASE_DIR, "data", "intents.json")
         self.intents_path = Path(intents_path)
         self.confidence_threshold = confidence_threshold
         self.typo_cutoff = typo_cutoff

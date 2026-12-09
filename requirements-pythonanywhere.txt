@@ -1,0 +1,5 @@
+# Loose minimum versions so PythonAnywhere's pre-installed system packages
+# can be reused without blowing the 512 MB free-tier disk quota.
+flask>=2.0
+nltk>=3.8
+scikit-learn>=1.1

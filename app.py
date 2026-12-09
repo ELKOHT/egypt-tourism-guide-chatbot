@@ -4,7 +4,13 @@ from flask import Flask, jsonify, render_template, request
 
 from nlp import TourismChatbotNLP
 
-app = Flask(__name__)
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+app = Flask(
+    __name__,
+    template_folder=os.path.join(BASE_DIR, "templates"),
+    static_folder=os.path.join(BASE_DIR, "static"),
+)
 
 # Load and fit the NLP model once at application startup.
 chatbot = TourismChatbotNLP()
